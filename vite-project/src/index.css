@@ -1,0 +1,18 @@
+body{
+  background-color: rgb(63, 60, 60);
+  display: flex;}
+
+.btn{
+  background-color: rgb(162, 201, 199);
+  margin-right: 9px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.1s ease-in;
+  margin-left: 9px;
+  box-shadow: 0px 5px 12px rgb(125, 156, 156);
+}
+
+.btn:hover{
+  background-color: aqua;
+  transform: scale(1.2);
+}
